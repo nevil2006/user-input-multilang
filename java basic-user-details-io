@@ -1,0 +1,32 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Name:");
+        String name = sc.nextLine();
+
+        System.out.print("age:");
+        int age = sc.nextInt();
+        sc.nextLine();
+
+        System.out.print("Language:");
+        String language = sc.nextLine();
+
+        System.out.println(name);
+        System.out.println(age);
+        System.out.println(language);
+
+        sc.close();
+    }
+}
+
+
+output:
+Name:nevil
+age:24
+Language:tamil
+nevil
+24
+tamil
