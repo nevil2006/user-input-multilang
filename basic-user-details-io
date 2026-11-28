@@ -1,0 +1,20 @@
+code
+
+PYTHON
+name = input("Name:")
+age = int(input("age:"))
+language = input("Language:")
+
+print(name)
+print(age)
+print(language)
+
+output:
+
+Name:nevi
+age:17
+Language:tamil
+nevi
+17
+tamil
+
